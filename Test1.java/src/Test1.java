@@ -13,13 +13,11 @@ public class Test1 {
                     System.out.print(" ");
                 System.out.print("*");
             }
-
             System.out.println();
         }
 
         // Lower Part
         for (int i = n - 1; i >= 1; i--) {
-
             for (int s = 1; s <= n - i; s++) {
                 System.out.print(" ");
             }
